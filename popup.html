@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Direction Setter</title>
+  <style>
+    body {
+      width: 250px;
+      padding: 15px;
+      font-family: Arial, sans-serif;
+      font-size: 14px;
+      text-align: center;
+    }
+    .container {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      margin-bottom: 15px;
+    }
+    label {
+      cursor: pointer;
+    }
+    .status {
+      font-weight: bold;
+      color: #2ecc71; /* Green */
+      margin-top: 5px;
+    }
+    .status.inactive {
+      color: #e74c3c; /* Red */
+    }
+  </style>
+</head>
+<body>
+  <h2>Custom Direction Setter</h2>
+  <div class="container">
+    <input type="checkbox" id="toggleExtension">
+    <label for="toggleExtension">Enable Extension</label>
+  </div>
+  <div id="status" class="status">Disabled</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
